@@ -213,7 +213,7 @@ docker cp mineru-openai-server:/vllm-workspace/vllm-workspaceoutput/test/hybrid_
 或者
 
 ```bash
-docker run --rm -it --gpus=all  -p 8000:8000  mineru-sglang:latest /bin/bash
+docker run --rm -it --gpus=all  -p 8000:8000  mineru:latest /bin/bash
 mineru-api --host 0.0.0.0 --port 8000
 ```
 
@@ -321,7 +321,7 @@ for pdf_file in tqdm(pdf_files, desc="正在处理 PDF 文件"):
 或者
 
 ```
-docker run --rm -it --gpus=all  -p 7860:7860  mineru-sglang:latest /bin/bash
+docker run --rm -it --gpus=all  -p 7860:7860  mineru:latest /bin/bash
 mineru-gradio --server-name 0.0.0.0 --server-port 7860
 ```
 
